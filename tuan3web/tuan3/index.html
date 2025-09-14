@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sky World</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #e6f0ff;
+    }
+
+    /* Header + menu */
+    .header {
+      background: #3399ff;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 20px;
+    }
+
+    .menu {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    .menu li {
+      margin-right: 20px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .menu a:hover {
+      color: yellow;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* Nội dung */
+    .content {
+      display: flex;
+      padding: 20px;
+    }
+
+    .form-box {
+      width: 50%;
+      background: #cce0ff;
+      padding: 20px;
+      border-radius: 5px;
+    }
+
+    .form-box h2 {
+      margin-top: 0;
+      color: #003366;
+    }
+
+    .form-box input,
+    .form-box textarea {
+      width: 90%;
+      margin: 5px 0 10px;
+      padding: 5px;
+      border: 1px solid #6666cc;
+      border-radius: 3px;
+    }
+
+    input[type=submit], input[type=reset] {
+      background: #3399ff;
+      color: white;
+      padding: 5px 10px;
+      border: none;
+      cursor: pointer;
+    }
+
+    input[type=submit]:hover, input[type=reset]:hover {
+      background: #6666cc;
+    }
+
+    .image-box {
+      width: 50%;
+      text-align: center;
+    }
+
+    .image-box img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      background: #f0f0f0;
+    }
+
+    .footer .quote {
+      color: blue;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="logo">Sky World</div>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <!-- Form -->
+    <div class="form-box">
+      <h2>Registration Information</h2>
+      <p>Start your travel planning now with our on-line tour registration form. 
+      Just tell us a little about yourself and your group and one of our travel 
+      experts will contact you to create the perfect custom built for your group's needs.</p>
+      <form>
+        <label>Full Name *</label><br>
+        <input type="text" placeholder="First Name"><br>
+
+        <label>Mailing Address</label><br>
+        <input type="text"><br>
+
+        <label>City</label><br>
+        <input type="text"><br>
+
+        <label>Country</label><br>
+        <input type="text"><br>
+
+        <label>Specific questions or requests about your tour</label><br>
+        <textarea></textarea><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </form>
+    </div>
+
+    <!-- Hình ảnh -->
+    <div class="image-box">
+      <img src="../image/sky.png" alt="Sky World">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p class="quote">You’ve arrived.<br>Journeys as great as the destinations.</p>
+    <p>&copy; 2016 Sky World Tours. All rights reserved.</p>
+    <p>Contact information: Student Name | Student ID | Testing Date</p>
+  </div>
+</body>
+</html>
